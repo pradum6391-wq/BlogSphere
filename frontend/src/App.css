@@ -1,0 +1,105 @@
+
+#root {
+    min-height: 100vh;
+}
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #0b1020;
+    color: #ffffff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #263047;
+}
+
+.navbar h2 {
+    color: #818cf8;
+    font-size: 26px;
+}
+
+.navbar span {
+    color: #aab3c5;
+}
+
+.hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+    text-align: center;
+}
+
+.tag {
+    color: #a5b4fc;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 78px);
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #818cf8;
+}
+
+.hero-content > p {
+    color: #aab3c5;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.connection {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 15px 22px;
+    background: #17213a;
+    border-radius: 12px;
+}
+
+.connection strong {
+    font-size: 14px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.online {
+    background: #22c55e;
+}
+
+.offline {
+    background: #ef4444;
+}
+
+.hero-content .tech {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    border-top: 1px solid #263047;
+    color: #8892a8;
+    font-size: 13px;
+}
